@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    font-family: 'Raleway';
+
+}
+
+.container {
+    max-width: 1320px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.col-12 {
+    width: 100%;
+}
+
+.col-6 {
+    width: 50%;
+}
+
+.col-2 {
+    width: 20%;
+}
+
+.col-4 {
+    width: 33.33%;
+    padding: 0 15px;
+}
+
+.col-3 {
+    width: 25%;
+}
+
+.justify-content-center {
+    justify-content: center;
+}
+
+.d-flex {
+    display: flex;
+}
+
+.d-flex-none {
+    display: none;
+}
+
+.justify-content-between {
+    justify-content: space-between;
+}
+
+.align-items-center {
+    align-items: center;
+
+}
+
+.align-items-end {
+    align-items: end;
+}
+
+/* header section start */
+
+.logo h1 {
+    color: #fff;
+    padding: 10px;
+}
+
+ul li {
+    list-style-type: none;
+}
+
+ul li a {
+    text-decoration: none;
+    padding: 10px;
+    color: #fff;
+}
+
+.bg-color {
+    background-color: black;
+}
+
+.nav-2 {
+    padding: 5px;
+}
+
+.nav-2 a {
+    color: darkgray;
+}
+
+.nav-3 {
+    margin-left: 10rem;
+    padding: 5px;
+}
+
+.fa-solid {
+    color: gray;
+}
+
+/* header section end */
+
+/* hero section start */
+
+h1 {
+    color: #000000;
+}
+
+.bg-color-2 {
+    background-color: #424242;
+}
+
+.content {
+    text-align: center;
+    padding: 100px;
+    color: #e3e3e3;
+}
+
+.content .h1 {
+    color: #fff;
+    font-size: 35px;
+    padding-top: 50px;
+}
+
+.content .ht {
+    color: #fff;
+    font-size: 35px;
+    padding-top: 20px;
+}
+
+.content p{
+    padding-top: 30px;
+    line-height: 2;
+}
+
+.content .btn {
+    margin: 30px;
+}
+
+.content .btn a {
+    text-decoration: none;
+    color: #fff;
+    border: 2px solid #0d00ff;
+    padding: 10px 15px;
+    border-radius: 50px;
+}
+
+/* hero section end  */
+
+/* other-shoes section start */
+
+
+.other-shoes .content h2 {
+    color: black;
+    font-size: 35px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.other-shoes .content p {
+    color: gray;
+    font-size: 18px;
+    text-align: center;
+    margin: 5px;
+}
+
+.other-shoes .card {
+    width: 100%;
+    height: auto;
+    margin-top: 5px;
+}
+
+.other-shoes .card .card-body .card-text {
+    text-align: center;
+}
+
+.other-shoes .card .card-body .card-text h2 {
+    font-size: 26px;
+}
+
+.other-shoes .card .card-body .card-text p {
+    font-size: 18px;
+    font-style: italic;
+    color: gray;
+    margin-top: 10px;
+}
+
+.other-shoes .card .card-body .card-text .price {
+    color: blue;
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+.other-shoes .text {
+    padding-top: 80px;
+    text-align: center;
+    font-size: 18px;
+    color: gray;
+}
+
+/* other shoes section end */
+
+/* footer section start */
+
+.footer {
+    background-color: black;
+    color: #fff;
+    margin-top: 70px;
+    width: 100%;
+    height: 70px;
+}
+
+.footer-a {
+    color: #fff;
+    font-size: 20px;
+}
+
+.footer ul li a {
+    font-size: 20px;
+}
+
+
+/* footer section end */

@@ -59,6 +59,10 @@ img {
     display: none;
 }
 
+.d-flex-none-1{
+    display: none;
+}
+
 .justify-content-between {
     justify-content: space-between;
 }
